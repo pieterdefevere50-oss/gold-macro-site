@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:40:46.374Z",
+  "generatedAt": "2026-12-02T13:36:32.977Z",
   "evergreen": [
     {
       "title": "Fed Rate Path / Policy Stance",
@@ -40,21 +40,30 @@
   ],
   "live": [
     {
-      "title": "Gold price forecast 2026-2027: Fed rate hikes threaten recovery",
+      "title": "Gold rises with US payrolls in focus; strong dollar limits gains",
       "sentiment": "bear",
       "impact": 2,
-      "text": "Signals higher-for-longer interest rates, raising the opportunity cost of holding gold — typically bearish.",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM1hYVDJUd1dOdVo5NFE2WUxtRkJvb1U2NXQwOGhQZ3o1VFNaT3hJb3RhcmVRSVVCY1ZwQzk5YXFhdXFYME5OU2hCZmVvQ0NVbm56c3VPX2ZCbjFhQ1dJMkRqdF9LdEtUa0xhOFpibE50LVFpRkRHdWRhemNVQll5Q0lZWEctdw?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 09:55:50 GMT",
+      "text": "Dollar strength makes gold more expensive for foreign buyers and tends to weigh on XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1NLQnZqSmVvbDNiZWlqVG9SaEdka0U4U2JneW14dGNMNU5DNXczZFhWam9QR0o2cVkybXVCYUpzU1pIbTJwb05aYTllXzRmN296Z0VyWTQ4dlVaNVk5Y2xIQUhqZF9xV3Nra0JKT0NvUk1tQUxxM0tiUWZqOGVfZzFLLUI4TExnOGVXYTVhSk1fa2lh?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 03:14:00 GMT",
       "isLive": true
     },
     {
-      "title": "Gold Price Forecast: Fed Rate Hike Bets Keep Pressure on Gold",
+      "title": "UBS Group: Year-end gold price target lowered to $4,250; long-term outlook remains supported by central bank buying demand",
+      "sentiment": "bull",
+      "impact": 2,
+      "text": "Reflects central bank accumulation of gold reserves, reinforcing structural demand.",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSUtIeDFkem1XZDR2YXVsM05FQ2trSUM4SDVEX0wxWXE5VDU5b2ItTkQ5eHYwZ3NwTFVXSUZjTHJFbGl4OF9ZTll0QzF4bWhyeFd1NEZLdEZsb1dZaFpxOC1zNi1mRGJaMUY3MFRkczdlRWQ5cnhPamc5Z2VaLUZWNzRsRElaZUFMNUoxbzdQWTNKa1BlTVB3SGowZnM?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 12:10:27 GMT",
+      "isLive": true
+    },
+    {
+      "title": "Gold firms with U.S. payrolls in focus; strong dollar limits gains",
       "sentiment": "bear",
       "impact": 2,
-      "text": "Signals higher-for-longer interest rates, raising the opportunity cost of holding gold — typically bearish.",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaDJtU3IwRExDaWFIZ2NfckJWenBRQUl3TEJSVmVvaTAwQmhKMHdGb3p2Mjk2U0Z3VHJRS0o2a3lpeGRQeDE0eE5iNWxjU2dJQUIwQmpJd0hXRnlMbnZyUkhyWXdfc3hiNWEyZ2JFallDcHFET0xZZldmMTI3RklxX3Zta3NMVkpBZHlQOWVYalJ3WWRKaUttYS1Rdk9xaU1KLUdHRGtWU2gxRzJyVEFxTg?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 13:33:33 GMT",
+      "text": "Dollar strength makes gold more expensive for foreign buyers and tends to weigh on XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WRDJVWkp1YWRfdk1FSVh0TFJRRzM3ZE1KblRsY0xiQk9LbUVCdEpHUTI2dnZfV3VOdjU5S3JlY2hqUENCWW9PVGdNUnlzT0ZRTC12azNSQnFKcnlqdlBtSDFmMUpNUXhLWU5rVnNZajJuWXdYMDNnS0wtZzPSAYIBQVVfeXFMT0ZmanJnNlczZnZOcWpGVmJiTWN1b0hrb0gyenNZRGo0Y1dpS0I0dVIyYlFKbjdMSmdaNlMtd2NJLXRLRTRHYXhFNkdJb1JkUVFqRS1IVWpMMHQ4cFE0V0ltSDJVVHR3NjZ6cE10ak15MmMwall0UFgyMlBTdXBObEpJdw?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 04:39:00 GMT",
       "isLive": true
     }
   ]
