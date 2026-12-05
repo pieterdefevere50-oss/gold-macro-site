@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:24:13.754Z",
+  "generatedAt": "2026-12-05T06:23:08.156Z",
   "evergreen": [
     {
       "title": "Fed Rate Path / Policy Stance",
@@ -45,7 +45,16 @@
       "impact": 2,
       "text": "Describes upward price momentum in gold itself.",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 02:33:00 GMT",
+      "pubDate": "Thu, 03 Dec 2026 17:29:30 GMT",
+      "isLive": true
+    },
+    {
+      "title": "Gold (XAU/USD) Price Forecast: Bullish Reversal Opens Path Toward Recovery",
+      "sentiment": "bull",
+      "impact": 2,
+      "text": "Conflict-related headlines typically boost safe-haven demand for gold.",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWW81RDJveVJuYXk2UU5SZUphd2YweVpxLWVYdmg5Vjl4d3RGM3NiWlNlNE5WNVNmT0ljSXV1ZVcwNnY2WXd4MDNTRldrMnRTUlM4cWJqUi1JOVZIbEE4TzFOMENRbXJnLXItWm01VGhYSjd5UkZhNlBKMXZMYjVIT3ZwSzM0OEFmNE1aaU5TR0d5M2lXQThFY0huVzM2cnRkTF9pLWtKR0ZPeVFRX1FYSjNKMnl2RVdmUEFhMzdHSQ?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 04:53:29 GMT",
       "isLive": true
     }
   ]
