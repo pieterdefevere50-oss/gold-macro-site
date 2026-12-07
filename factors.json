@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:37:38.414Z",
+  "generatedAt": "2026-12-07T21:28:13.672Z",
   "evergreen": [
     {
       "title": "Fed Rate Path / Policy Stance",
@@ -40,57 +40,12 @@
   ],
   "live": [
     {
-      "title": "Gold falls as firm dollar shifts focus to Fed meeting",
-      "sentiment": "bear",
-      "impact": 2,
-      "text": "Describes downward price momentum in gold itself.",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 05:33:11 GMT",
-      "isLive": true
-    },
-    {
       "title": "Gold (XAU/USD) Price Forecast: Bullish Reversal Opens Path Toward Recovery",
       "sentiment": "bull",
       "impact": 2,
       "text": "Conflict-related headlines typically boost safe-haven demand for gold.",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWW81RDJveVJuYXk2UU5SZUphd2YweVpxLWVYdmg5Vjl4d3RGM3NiWlNlNE5WNVNmT0ljSXV1ZVcwNnY2WXd4MDNTRldrMnRTUlM4cWJqUi1JOVZIbEE4TzFOMENRbXJnLXItWm01VGhYSjd5UkZhNlBKMXZMYjVIT3ZwSzM0OEFmNE1aaU5TR0d5M2lXQThFY0huVzM2cnRkTF9pLWtKR0ZPeVFRX1FYSjNKMnl2RVdmUEFhMzdHSQ?oc=5",
       "pubDate": "Mon, 07 Dec 2026 02:07:00 GMT",
-      "isLive": true
-    },
-    {
-      "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
-      "sentiment": "bear",
-      "impact": 2,
-      "text": "Signals higher-for-longer interest rates, raising the opportunity cost of holding gold — typically bearish.",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 02:15:00 GMT",
-      "isLive": true
-    },
-    {
-      "title": "U.S. rate hike fear hits gold, silver prices",
-      "sentiment": "bear",
-      "impact": 2,
-      "text": "Signals higher-for-longer interest rates, raising the opportunity cost of holding gold — typically bearish.",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN0Z3X2J5Y3dqRlJPdnZHSWVWOHJkQnJySHJET0VGM2lQT2lMU1RaakE0dUJWdmdPbDBOYlhUM2ZfeDhzNWNhZXY1LV9NdXZUaVdnSWpPRllTcFFaRktRRWwxdHZaZ2kwLWlXZ0VrTXJTbU1IdzA4Qjg5bW8wekN5S05ra05aT3Z0VE43OWNXcEZDejVxZTV1UUlvZXVnd1NTbVN2TGh30gGsAUFVX3lxTE5tUVIxbjBXbmg0YXpzTkVNT3lUd002ZnBSV0tMc0RtYTZjNTRJWDd5c0ZnUi1FQjVjaUJtV1hHWldrcmZBTWgzc2Q0N3Z3R1NEdE9fbjdfUkNONU5PbVFoUWYxX0FtUmRHWHd2WDQyNXA4eGFGQ3NaSTE3Nk1nUDBQczR6MWZ2S0hmNjVqZTlVSVI1LS1QSWZnSFo5RTNEY2hlZkdsTnNheFhtM1E?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 01:01:00 GMT",
-      "isLive": true
-    },
-    {
-      "title": "Gold falls as firm dollar shifts focus to Fed meeting",
-      "sentiment": "bear",
-      "impact": 2,
-      "text": "Describes downward price momentum in gold itself.",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX3EzYVRlMWw2Qm82ZFVBQkZLREJKZm5fSFQtdUZvUUpDdmtFdFk1b05vZkNFU29sQmhhSGxFRldpa05XX2xwZlNpaDAyVkVVYWdiQXhuRWdZRGN0UXdBS0VXU1JXX3NoYlJGalREaEdjdFMycV9lOEdwNkF0OGpVT0dfTEFhN2VEb285UFExTUdvMy15VzlwZ19B0gGaAUFVX3lxTE5fcTNhVGUxbDZCbzZkVUFCRktEQkpmbl9IVC11Rm9RSkN2a0V0WTVvTm9mQ0VTb2xCaGFIbEVGV2lrTldfbHBmU2loMDJWRVVhZ2JBeG5FZ1lEY3RRd0FLRVdTUldfc2hiUkZqVERoR2N0UzJxX2U4R3A2QXQ4alVPR19MQWE3ZURvbzlQUTFNR28zLXlXOXBnX0E?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 04:33:00 GMT",
-      "isLive": true
-    },
-    {
-      "title": "Gold Price Outlook: GLD Inflows Rise Ahead of CPI as Trump Urges Rate Cuts",
-      "sentiment": "bull",
-      "impact": 2,
-      "text": "Signals lower interest rates ahead, which reduces the opportunity cost of holding non-yielding gold — typically bullish.",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU1VsSUlMZ0hEX0RRa1h4enBuYkVHcnRrU1Y2WmpjQk1hU2d5NjNJWDREMlNTRGZJQUF1OFdWMWlqdkxHaDd5N3ZJZ000ZV9xcDZReDZ6aFduTF93VTlwdzlpa3BrcGMyZExkVTM5LXBoM0czSlk4M1hjZGJpQzNfX3NSbDNYZFdVa0ZXbEh1bHVoZGhDR1RjdzRYVWFyV0NmZ2pPdTZGTzN6eUI4TGdXUjQ2ODM4Y2kwdDlyZm03bFV2dTdjTjdZenJOR1VzZw?oc=5",
-      "pubDate": "Sun, 06 Dec 2026 20:30:06 GMT",
       "isLive": true
     }
   ]
