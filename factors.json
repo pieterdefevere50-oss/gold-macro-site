@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:59:51.658Z",
+  "generatedAt": "2026-12-10T02:30:53.551Z",
   "evergreen": [
     {
       "title": "Fed Rate Path / Policy Stance",
@@ -38,5 +38,60 @@
       "text": "Ongoing geopolitical stress supports a baseline safe-haven bid under gold. Acute escalations or de-escalations show up as live items below."
     }
   ],
-  "live": []
+  "live": [
+    {
+      "title": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields",
+      "sentiment": "bull",
+      "impact": 2,
+      "text": "A dovish tone from policymakers points to easier monetary policy ahead, typically supportive for gold.",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:29:47 GMT",
+      "isLive": true
+    },
+    {
+      "title": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report",
+      "sentiment": "neutral",
+      "impact": 2,
+      "text": "Headline contains mixed signals — both \"gold jumps\" (typically bullish) and \"rate hike\" (typically bearish) language appear.",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZnQzRGlwM1dndjBpb2lzWXJzMVRaWVNkVl80dlBtQmtIelNxYWh2N1lRRS1jVHVqUDVfSVV6RnpkNTBnMjUxMWNXaHowMVBHbnMyT3RoWHJ4ZEJXTUttOUhuZk9ISjRCYTZoMjJwRFgzcE5mUGNnOTZnUEdxRXFDV0w2ZldjQUhwVEFUQWh1ZHJUdkVVY0lWX3JIRkdMekhtdUpKbDU4MmZ3alFnOTB2WDdMM0Vfdw?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 22:11:57 GMT",
+      "isLive": true
+    },
+    {
+      "title": "Gold price slips as Fed signals more rate hikes ahead in 2027",
+      "sentiment": "bear",
+      "impact": 2,
+      "text": "Signals higher-for-longer interest rates, raising the opportunity cost of holding gold — typically bearish.",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVE15SHlMSXI4N3ZZbWdUOU5QcGsteWViMm5tc0UwWWQ2U3d3eFVwUkJIVmZVUFlzcFA2U1AzLWY1SjFLbFRTZ3R6LTV3R2xjSmFEX3I3bHBXZ3d4V2xYLVVNN1pIZm9VNmxvQ09YVzFqdm9UNHhEeHJ1WkY5cU1OYlJBbS1FOHE3b3NKWHowSnlUR00?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 20:14:04 GMT",
+      "isLive": true
+    },
+    {
+      "title": "Fed Dashes Hopes Of Gold Rally After Signaling More Interest Rate Hikes",
+      "sentiment": "bear",
+      "impact": 2,
+      "text": "Signals higher-for-longer interest rates, raising the opportunity cost of holding gold — typically bearish.",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGNSU0p5b0ZybmE2bkYzdkV0VnRJeEx3bnFJQTdpcEs2R0RZSGlvVVNncEljNDh0Y2NrNHRLalR0OVhEQTFYTjE2SVpBMVFCWWNFYVQxQmVOeUdSNDdRX3Zpb21XRTRhYW1IR2Z1cm5Cc2tPSE91SElfY2tYSWJzTVFTMTluMktfZGx4RnFoTkdpR21WOVBTTGozWUxReXdQaTN2dm9QZTNfRVhXWWhZRUZOY0JWQ3MtSWM4emRYb05iZw?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 20:06:00 GMT",
+      "isLive": true
+    },
+    {
+      "title": "Gold rebounds toward $3,800, silver jumps over 1% before Fed rate announcement - Kitco AM Report",
+      "sentiment": "bull",
+      "impact": 2,
+      "text": "Conflict-related headlines typically boost safe-haven demand for gold.",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3Z3VWl4Z2c2dkI1SExSX2hzMkx5ZFFwMVNWVEtIZTlfckxVRDJoeFoxNXNxRHZxVG1FV2hmUDFwNFduMDlNeTNSdGIxYndVOU9iTjFERmF6NFUzQnByUGt0Y2h1ZWZmRFdEQ0ZmamtYaGNSZnIwY0dfNkF0MWVUMmxzOEh6clZhUVVQejhrMDhDVFVyS1didzZPWk9UWnB5bTZMdE42VHRSNDhYSm8tLVk3REg2dzhrbE5Z?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 14:03:55 GMT",
+      "isLive": true
+    },
+    {
+      "title": "Gold climbs toward $3,800 as Fed rate decision takes center stage",
+      "sentiment": "bull",
+      "impact": 2,
+      "text": "Conflict-related headlines typically boost safe-haven demand for gold.",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOVQ2NGpHSmpFQWE3dmNQU1FuelRJeXR3MFhPZFNYczZWVHB1LWk2TjBRWXVDalFvLTF3TkVhWEgyT0RSSks3OGNrUG93SXh0dXdzT3RBTVhsTzdlVk5sVFptTzNwZVZtMzVmbk5oRDNQbjAxazdsYmRpV195S2hlMEdkMkpNSGxCeWFJYm1vVGthcjlHampaVE9qVDBYajM5dk1rVWY4V1otdzRhbVE?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 16:01:11 GMT",
+      "isLive": true
+    }
+  ]
 }
