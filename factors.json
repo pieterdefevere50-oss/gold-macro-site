@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:44:09.996Z",
+  "generatedAt": "2026-12-13T11:58:00.157Z",
   "evergreen": [
     {
       "title": "Fed Rate Path / Policy Stance",
@@ -38,15 +38,5 @@
       "text": "Ongoing geopolitical stress supports a baseline safe-haven bid under gold. Acute escalations or de-escalations show up as live items below."
     }
   ],
-  "live": [
-    {
-      "title": "Forget the Safe Haven: Gold Producers Are Pitching Cash for 2027",
-      "sentiment": "bull",
-      "impact": 2,
-      "text": "Points to safe-haven demand as investors seek protection from risk.",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ0JqQzZISFM4VXdUS0s1UzJwRTVsZ0R5ZFM5bzM5Y21PTU9Gc0dwdzJSM09sclBUZjc1WTVFSTFSUHpGN2lCc1ZlTTFLTzdiTnZJVDBDMXNjbllpaXVsNEtIQ1RoYldzaDA4aTM0UFRmYnh2d3RRTU03Z3lRUmlDVjhrcFRiOWhhZVloSkxPNERjT0Z4SHVPRExJMDJzWVk?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 10:21:05 GMT",
-      "isLive": true
-    }
-  ]
+  "live": []
 }
