@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:58:00.157Z",
+  "generatedAt": "2026-12-14T03:40:44.309Z",
   "evergreen": [
     {
       "title": "Fed Rate Path / Policy Stance",
@@ -38,5 +38,24 @@
       "text": "Ongoing geopolitical stress supports a baseline safe-haven bid under gold. Acute escalations or de-escalations show up as live items below."
     }
   ],
-  "live": []
+  "live": [
+    {
+      "title": "Hawkish US rate outlook keeps gold prices in check",
+      "sentiment": "bear",
+      "impact": 2,
+      "text": "A hawkish tone from policymakers points to tighter-for-longer policy, typically a headwind for gold.",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa29Hb0RVTHVFTTFtMEtsUlhaMmJCd1UtVmd3ZHNhZE1GTjgxMG9OZkpDd3QtdjlwNlNtY0c3NGlJWjh2THpheEU4OVowQ1NGbzFaZ24wNEl6U25NR2ZyZU01a3plbWNsOEVzMHJybEtncTdCRVZIdUdWY1FVeHRsbTloamZKRE1FdU1CMzB4LWFYeVpsTGlyUkhBUGw3NERXY0ZsWURB?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 23:12:00 GMT",
+      "isLive": true
+    },
+    {
+      "title": "Gold declines to near $3,700 as hawkish Fed outlook weighs",
+      "sentiment": "bear",
+      "impact": 2,
+      "text": "A hawkish tone from policymakers points to tighter-for-longer policy, typically a headwind for gold.",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ3VfWVpJbWRRQ3c3RlhGd1NlWGRYR0NwbkxRSHg5cVYyZ01ROEdyNzRqYnpGdGZqTW91cnU2QjNpQmI0TUFBSTNmQzd4dnA5dnNNQzBpV21CRWRMVnNLSVFfWkhfMGVkdExLRXNDSE5aZFZJaHJKS3Nra1hGZGJOWWlhT1JhN2ZWaDBRWFhFa3BqMVNDbmM2ZFJ0TUV1R0xCUGc?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 02:07:52 GMT",
+      "isLive": true
+    }
+  ]
 }
