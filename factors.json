@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:07:10.245Z",
+  "generatedAt": "2026-12-21T04:19:04.176Z",
   "evergreen": [
     {
       "title": "Fed Rate Path / Policy Stance",
@@ -45,7 +45,16 @@
       "impact": 2,
       "text": "Dollar strength makes gold more expensive for foreign buyers and tends to weigh on XAU/USD.",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3dUY3l2NDh1M0ZUOEppaDkzdUVfZjJKN0k2TXhjaXdKY09JMlI1c0daMnpGdUIyWElfdjdmN1MyWFJac0dlYzVLbFVWX1dxWUMyUThFTTFIZWNoOW1vbktMaDNUVzAxWWtna2owT1dLSi16X1p1VDFTQVRFZ2lEekRZU1ZHOEQ4WW10bThqc2thRG1CSTJLdlJoUERDU3V3QmMwVV9tWjk4Ym5DaXF4a0dORlJydw?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 23:06:11 GMT",
+      "pubDate": "Mon, 21 Dec 2026 02:00:00 GMT",
+      "isLive": true
+    },
+    {
+      "title": "Gold Bulls Seize on Warsh Remarks as Dollar Dumps",
+      "sentiment": "bull",
+      "impact": 2,
+      "text": "Conflict-related headlines typically boost safe-haven demand for gold.",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdDBOekVubVhlMkMySTlUNDhna2x3NHNGWEl6X0xaa2paNi1sbDJWUU5qOVF1S3RMY1V3ZWlVTG0yOG05dTBfb1RmeHc3eHY4em5DSS1tdmhyOHV4eGJmQkhramRaUEdEdFVzNWRwaFVYcVd4TlE0NGhSMEhCM0VkR0s3aFRPNl9qTmx0QWZKXzJBb001c2E4OQ?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 19:46:04 GMT",
       "isLive": true
     }
   ]
