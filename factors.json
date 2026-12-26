@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:42:47.764Z",
+  "generatedAt": "2026-12-26T19:57:01.091Z",
   "evergreen": [
     {
       "title": "Fed Rate Path / Policy Stance",
@@ -38,15 +38,5 @@
       "text": "Ongoing geopolitical stress supports a baseline safe-haven bid under gold. Acute escalations or de-escalations show up as live items below."
     }
   ],
-  "live": [
-    {
-      "title": "Gold Defies a Hawkish Fed as December’s Strongest Window Nears",
-      "sentiment": "bear",
-      "impact": 2,
-      "text": "A hawkish tone from policymakers points to tighter-for-longer policy, typically a headwind for gold.",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUNrMWRlVWEwT0ZpNkdOb2NFalZIWW5oamFfQ2NhdlpDSUx1amlUU2V0ZGl0VUdfZFd2ZlBXeF9JbmxucG4wS09SV1VFSEtjOVJlWFVKTmctcEVTOHZMWUlhTWNqOWlYclo4QnhkUV9SNkRhVFhmLU1YVUFNRUFMY1RRNTBoQkFTSms2czcyUlNNSHBnaU1jWm5salZlMnJNS2xiczZVV2UxaHVkTFE?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 03:01:32 GMT",
-      "isLive": true
-    }
-  ]
+  "live": []
 }
