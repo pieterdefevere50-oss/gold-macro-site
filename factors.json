@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:08:23.157Z",
+  "generatedAt": "2026-12-26T04:51:08.259Z",
   "evergreen": [
     {
       "title": "Fed Rate Path / Policy Stance",
@@ -40,12 +40,21 @@
   ],
   "live": [
     {
-      "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
+      "title": "Gold Falls Over 16% This Year, Biggest Annual Drop in 13 Years, Yet Goldman Sachs and UBS See $4,650–$5,000 an Ounce by 2027",
+      "sentiment": "bear",
+      "impact": 2,
+      "text": "Describes downward price momentum in gold itself.",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KREJMUlNVOWNFYXo2ZEFwVjB0M01oUGNCUmI1VV9DNXRMeDNBdy1oVHVCRnFoa0dSVDdCSUtvWnR0OWU5cFdTUTNkeGRsYnBuMEItRHYzUWhtbldxN2tfSW93cjVYZFFBQWxSamhxbGxJYTN5a1E?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 00:55:00 GMT",
+      "isLive": true
+    },
+    {
+      "title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - TalkMarkets",
       "sentiment": "bear",
       "impact": 2,
       "text": "Signals higher-for-longer interest rates, raising the opportunity cost of holding gold — typically bearish.",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 04:29:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1uLUdNMlVSMmlKZzNDN0E0bUJmd3k4RXNlU0p4eFcyVEYtdDZIZzNuRk56aHVlUzVJY05B?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 01:00:00 GMT",
       "isLive": true
     }
   ]
