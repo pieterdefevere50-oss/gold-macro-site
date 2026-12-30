@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:14:51.803Z",
+  "generatedAt": "2026-12-30T15:49:17.464Z",
   "evergreen": [
     {
       "title": "Fed Rate Path / Policy Stance",
@@ -40,12 +40,30 @@
   ],
   "live": [
     {
+      "title": "Gold price today, Wednesday, December 30, 2026: Gold prices dip below $3,600 on strong dollar, Fed expectations",
+      "sentiment": "bear",
+      "impact": 2,
+      "text": "Dollar strength makes gold more expensive for foreign buyers and tends to weigh on XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOSlhDcnVXS2tsZE52ekxqZ2xXMWRobGxqNzZBVXFxZHJyZG1JTlUzX0JoTEpoUV91dGFacUtHSmxEcGNBcW11SXZwVVAySmIwLUhvb2VQZGx6eThuVmVldzBGNjM3ckVjS2tLaXNKamlUdXN4dlJsaDBKZ25YNXhJYkRIMGJYSVotSmgweE5IN3lIclBhUHV1VWhMWS14Y250eDBuSGJ1ZHJ0aHhXWUpiOUF3VVFMODVyUVZ6cGxSZEpYT0gxcC0tOVhNRl9hTmdEZ3AtV3A1TzlqLUpfcU5meEpBV0Jiekk5b2VyS1U0cmpvVWVUb3lCVUoxY2M2LTVRZ3pPQkFNY0ItcmR3?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 14:40:26 GMT",
+      "isLive": true
+    },
+    {
       "title": "Gold falls as dollar firms, traders eye Fed minutes",
       "sentiment": "bear",
       "impact": 2,
       "text": "Describes downward price momentum in gold itself.",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
       "pubDate": "Tue, 29 Dec 2026 19:42:48 GMT",
+      "isLive": true
+    },
+    {
+      "title": "Gold falls to five-week low, silver approaches $40 as investors await Fed minutes – Kitco AM Report",
+      "sentiment": "bear",
+      "impact": 2,
+      "text": "Describes downward price momentum in gold itself.",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc3JleExURVF6cG9GTmJvQ3Rxd3JBTHhCQWZ4TGhqRUhHX254MmNTVV9QY0J0T2ptOHJadXVfVFBZRkF5M3l6bC1rWjNBLVZnalM0QWZmQWNtamJuWmhaQ2pPOWZNaW9qWW9uLU5paC0wSGlwN1JicEVtWUdQd0JvelRUSmJScGN0Y1dlSmNlc3BaWHk3U003aUF4V2ZZVVpqQTN3enZMLVBZX2l4eHJ2dy15OUdwUUJ2VklV?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 13:59:55 GMT",
       "isLive": true
     },
     {
@@ -58,21 +76,12 @@
       "isLive": true
     },
     {
-      "title": "Gold price today, Tuesday, December 29, 2026: Gold reaches largest yearly deficit following Cuba airstrikes",
-      "sentiment": "bull",
-      "impact": 2,
-      "text": "Reflects concerns about the US fiscal deficit, supporting gold as a hedge.",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQLUdKdjNpWDVVMTNPSVFHeElMMVdCRFZkZktnQ3Q1bE83UDZUT3dSWmw5dnJNbFROem4xclZHUW52X3Z5cDItS05JOEM3OVVybUlTa1pMUGxGbUhacy1mWkcxSEM2NTVid3d4WU5wSlhvQnhPbm1XbDNWcTE1bFVsUGozTVRCcnVHSkVkSm8tbk4zcWRKVmNBNTNZYVh4THJ0ZGN5SUxaWEdxZmlvN21fT3FuaHBnaEkyYVM4X19EOXNFYzdNT1FkVnk4dkxXUFloNmdRLXlhYm9tTElPNTZLQlQzcXpKWVl6dlhGT3FycWZpZXV4dzNiWms0T1FMSi1SbUJsREVpbEgwSVU?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 16:21:13 GMT",
-      "isLive": true
-    },
-    {
-      "title": "Gold Price Forecast: XAU/USD sees a profit-taking pullback ahead of FOMC Minutes",
+      "title": "Gold Price Resumes Selloff as Strong Dollar Caps Demand",
       "sentiment": "bear",
       "impact": 2,
-      "text": "Describes investors locking in gains after a run-up — typically a near-term headwind.",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUjV1RjFZZkNMM2x3M21UNFQycFpmZWMxYTZUTzFMUXJBMGdCWlVMUkRoNURwckpUVTdRTmRUN0J2UmdnenFxVGY2aWtQMzhlLXVSa0xUeldCNFZyUVZHdHc3ZE1LNXFIT0RTTGs4aXpIT1pieTFSTzJNRHFlTkI2ZlJObXY1NWhIeWZtdEJWTUtNT2tOOEN2eVVtNzBhemQ4QTFpTEhSb0RLdmRpdGhrcVk1bk1nU1dOcXpZUjhpYlhHYl9q?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 02:45:58 GMT",
+      "text": "Dollar strength makes gold more expensive for foreign buyers and tends to weigh on XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNalcxaHVXLVZsdjJhd0dPNFNWcjlQZTRVbnBsa0lJLW9HdElhMVBOTThvRGhYZW1pOW1FM0V5TnUxdTdEWW1iZlRtNmVLclJZWXY2NVVSRFhpYVFCVHN0c09aT0FMWFlkRVcxS0M3SXpWc1E1NlFIblMwNjYyMmRsQUZGR0RFNzIxU0YxdlA2ZERfT3ZkQlg3SGtNWjRqMTBpUEk3cnoyQmN2dw?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 13:43:40 GMT",
       "isLive": true
     }
   ]
