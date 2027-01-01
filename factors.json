@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:01:13.119Z",
+  "generatedAt": "2027-01-01T01:13:44.241Z",
   "evergreen": [
     {
       "title": "Fed Rate Path / Policy Stance",
@@ -38,33 +38,5 @@
       "text": "Ongoing geopolitical stress supports a baseline safe-haven bid under gold. Acute escalations or de-escalations show up as live items below."
     }
   ],
-  "live": [
-    {
-      "title": "Fed rate hike fears drag gold price towards worst annual loss since 2013",
-      "sentiment": "neutral",
-      "impact": 2,
-      "text": "Headline contains mixed signals — both \"war\" (typically bullish) and \"rate hike\" (typically bearish) language appear.",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONl9xRHR4SkJ6VGU2T3dkaUFKdmk3SHpoZU1PVzdELUZJU3Z5WkNYSE1VUmx0M01NQlhkem5CN3RUbjNhWEJTc2NHSHN6TkJpeDAxOU51dmNRT09rQzkwTHluYnNHMUxkcXV6R25taDc3YmlLbks0cXcyU0gxUXQyQXVqVWRwaVkxRXVvS3cwRGYybmh2eG1oWkNING5ITTM3LWc?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 14:03:45 GMT",
-      "isLive": true
-    },
-    {
-      "title": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength",
-      "sentiment": "bear",
-      "impact": 2,
-      "text": "A hawkish tone from policymakers points to tighter-for-longer policy, typically a headwind for gold.",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 20:03:46 GMT",
-      "isLive": true
-    },
-    {
-      "title": "Gold price falls again as the Fed signals more rate hikes",
-      "sentiment": "bear",
-      "impact": 2,
-      "text": "Signals higher-for-longer interest rates, raising the opportunity cost of holding gold — typically bearish.",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ1FBYnlZcU1iSUtyUE1ka0hMcTdmTVpzbDNIb1F0VG15TGpsTHM2eW14OXliUUpEaGN1MGlSNXVhMDBjZC01anZSUVUybXNDUkU1emZ5MWMxcHNrTWVSYTFyYmRxcVItMzBBZGl4MFhoSzczcFFCVHE5Sy1LVHJEbE5oc0dCaGpTVHVaTV8zNXE5b1BLNUE?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 02:16:35 GMT",
-      "isLive": true
-    }
-  ]
+  "live": []
 }
