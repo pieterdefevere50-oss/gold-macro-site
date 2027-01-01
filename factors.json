@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:13:53.931Z",
+  "generatedAt": "2027-01-01T21:58:43.301Z",
   "evergreen": [
     {
       "title": "Fed Rate Path / Policy Stance",
@@ -38,24 +38,5 @@
       "text": "Ongoing geopolitical stress supports a baseline safe-haven bid under gold. Acute escalations or de-escalations show up as live items below."
     }
   ],
-  "live": [
-    {
-      "title": "Fed rate hike fears drag gold price towards worst annual loss since 2013",
-      "sentiment": "neutral",
-      "impact": 2,
-      "text": "Headline contains mixed signals — both \"war\" (typically bullish) and \"rate hike\" (typically bearish) language appear.",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONl9xRHR4SkJ6VGU2T3dkaUFKdmk3SHpoZU1PVzdELUZJU3Z5WkNYSE1VUmx0M01NQlhkem5CN3RUbjNhWEJTc2NHSHN6TkJpeDAxOU51dmNRT09rQzkwTHluYnNHMUxkcXV6R25taDc3YmlLbks0cXcyU0gxUXQyQXVqVWRwaVkxRXVvS3cwRGYybmh2eG1oWkNING5ITTM3LWc?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 16:50:19 GMT",
-      "isLive": true
-    },
-    {
-      "title": "Gold could return to record highs in 2027 once the Fed blinks – AuAg Funds’ Eric Strand",
-      "sentiment": "bull",
-      "impact": 2,
-      "text": "Describes gold pushing to fresh highs — price momentum in its own right.",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQjlEV3hSNGYzQW5uSzlJMnpzaEw1Njd6YzA5c1hKZ0FGcEtjaFZteGh6S1MzaFJGa0ZrNWwxblJNU1cxbkxGS1R5MGJSSFp0VDNIdXNhejByRVR2WnhGb0R4NXRjSkxrbVFobE1PNFFUZWRlRzZMcUIxcE4yeDNMb2Nfbll5RG5lYWROWlVFWTZwQTRvSnU3blRPS0VOLURSTXNxQnc3dkczck1LTnRuN3lTZnljQWhwaHZpVA?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 20:02:44 GMT",
-      "isLive": true
-    }
-  ]
+  "live": []
 }
